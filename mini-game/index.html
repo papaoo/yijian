@@ -1,0 +1,14 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>一箭又一面 · 开发预览</title><link rel="stylesheet" href="style.css"></head>
+<body><main id="app">
+<div class="gallery-bg"><div class="moon-gate"></div><div class="banner left"></div><div class="banner right"></div></div>
+<section id="home" class="screen">
+<header class="top"><div><button class="currency" id="balance">◉ 0</button><button id="collectionMeter" class="meter" data-action="collection">收藏进度 0 / 12</button></div><div class="utilities"><button data-action="mail">✉<small>邮件</small></button><button data-action="settings">⚙<small>设置</small></button><button data-action="profile">玉<small>藏家</small></button></div></header>
+<div class="brand"><div class="seal">箭</div><h1>一箭又一面</h1><div class="subtitle">立体解谜 · 收藏解封</div></div>
+<div class="hero"><canvas id="homeCube" aria-label="点击开始立体解谜"></canvas><div class="pedestal"></div><button id="start" class="start">✦ 点击开始游戏 ✦<small id="nextLevel">第 1 关</small></button></div>
+<div class="entries"><button data-action="daily"><span class="feature-icon calendar">✓</span>每日挑战</button><button data-action="collection" class="museum"><span class="feature-icon gate">宝</span>展馆</button><button data-action="levels"><span class="feature-icon scroll">卷</span>主题关卡</button></div>
+<div class="gift"><span class="gifticon">禮</span><div><strong>每日登录奖励</strong><small>今日可领取玉钱 ×100</small></div><button id="gift">立即领取</button></div>
+<nav><button class="selected" data-action="home">⌂<small>首页</small></button><button data-action="collection">◇<small>收藏</small></button><button data-action="rank">♜<small>排行</small></button><button data-action="events">▣<small>活动</small></button></nav>
+</section>
+<section id="play" class="screen hidden"><header class="play-head"><button id="back">‹</button><div><strong id="levelLabel">第 1 关</strong><small id="treasureLabel">玉器馆</small></div><button data-action="settings">⚙</button></header><div class="progress"><span id="progressText">解封 0%</span><div><i id="progressBar"></i></div></div><div class="play-stage"><canvas id="gameCube" aria-label="点击箭头，拖动旋转立方体"></canvas><div class="pedestal"></div></div><p id="instruction" class="instruction">点击箭头 · 滑动旋转</p><div class="tools"><button id="hint">✦<small>提示</small></button><button id="undo">↶<small>撤回</small></button><button id="restart">⟳<small>重开</small></button><button id="resetView">⊞<small>视角</small></button></div><p class="prototype">开发预览 · 文物资产与光影待制作</p></section>
+<dialog id="modal"><div class="modal-inner"><button class="close" id="closeModal">×</button><h2 id="modalTitle"></h2><div id="modalBody"></div></div></dialog>
+<div id="toast" role="status"></div></main><script src="../docs/cubit-core.js"></script><script src="model.js"></script><script src="view.js"></script><script src="main.js"></script></body></html>

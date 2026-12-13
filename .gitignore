@@ -1,0 +1,52 @@
+# build output
+build/
+.gradle/
+*.apk
+!docs/**/*.apk
+
+# machine-specific and secrets
+local.properties
+keystore.properties
+*.jks
+*.keystore
+
+# leaderboard server runtime files
+server/cubit-leaderboard
+server/cubit-db*.json*
+server/admin.token
+server/backups/
+
+# editors
+.idea/
+*.iml
+.DS_Store
+.claude/
+
+# local-only notes and store submission material
+submission/
+
+# Yijian mini-game local QA
+mini-game/.qa-chrome-*/
+mini-game/home-390x844.png
+mini-game/game-390x844.png
+mini-game/home-test.png
+# Historical pre-clone H5 test projects are preserved locally, not part of the fork
+prototype/
+tests-mini/
+# The expanded original A01 reference images are versioned; avoid committing duplicate zip
+art_reference/*.zip
+
+# Cocos Creator generated workspaces, builds and editor caches
+cocos-game/library/
+cocos-game/temp/
+cocos-game/build/
+cocos-game/local/
+cocos-game/node_modules/
+cocos-game/profiles/
+cocos-game/.creator/local/
+# External raw art and nonredistributable work files
+art-source/external/
+art-source/work/
+*.blend1
+# Local preview process logs
+.local-dev-server*.log

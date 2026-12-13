@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 7 and older: the square icon. Android 8+ uses drawable-anydpi-v26/ic_launcher.xml (adaptive). -->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:drawable="@drawable/ic_launcher_legacy" />

@@ -1,0 +1,226 @@
+# Changelog
+
+## 1.10.4 (2026-12-12)
+
+- **Bars that match the screen**: the status and navigation bars now take the colour of the screen they touch, and darken with it when a sheet or a result card opens. On Android 15 and newer they had stopped following the screen at all.
+- **Tidier sheets and pages**: long sheets keep their rounded corners while you scroll them, pages fade out at the edges instead of cutting off, and the Powerups intro in Settings has room to breathe.
+- **Social, explained**: with global rankings off, the Social tab now says what you get by turning them on (friends and their ghosts, the daily and weekly boards, the World Cube) and what goes to the board.
+- **Testers wanted**: Cubit needs 15 people to keep the Google Play test installed for 14 days. Sign up on the website.
+
+## 1.10.3 (2026-12-11)
+
+- **Cubit is coming to Google Play**: a Play build joins the GitHub and F-Droid ones. Same game, same key, so you can switch between them without losing anything.
+- **Ready for Android 16**: Cubit now draws edge to edge, around the status bar, the navigation bar and any camera cutout, and the back gesture works the new way.
+- **Crash reports** (optional): if Cubit crashes, it can send what went wrong to Cubit's own server next time it starts: the app and Android version, the phone model and the error, nothing that identifies you. Only while global rankings are on, and you can switch it off in Settings.
+- **Privacy policy**: Settings → About now links to it, and there's a page that explains how to have your rankings data deleted.
+
+## 1.10.2 (2026-12-11)
+
+- **Long backups restore**: on Android 14 and newer the restore box stopped at 5,000 characters, and a backup with a full board of saved runs is far longer, so it could never be restored. The box now takes a code of any length, and if a code is cut short Cubit says so, with how much of it came through.
+- **Backup files**: Settings → Progress → **Save a backup file** saves everything to a file (Downloads, a cloud drive, or mail it to yourself). On the new phone, Restore a backup → **Open a backup file**. No copying and pasting a very long code.
+- **Taps near an edge stay on your face**: a thin, almost edge-on strip of the next face could catch a tap meant for an arrow near the edge. A tap now stays on the face under your finger, and an edge-on face only takes a tap that lands right on it, none at all while it's too thin to aim at. Arrows that cross the edge still work. The browser player has the same fix.
+
+## 1.10.1 (2026-12-03)
+
+- **A new daily cube every day**: since 1.7 the daily cube could stay the same for several days in a row (19 to 29 November were all one cube). When a cube's pink arrow wasn't buried deep enough, Cubit tried again with the next day's seed, so neighbouring days ended up on the same cube. From 4 December every day is its own cube. Past dailies in the archive stay exactly as they were, and older versions of the app still get their daily runs ranked. The browser player has the fix already.
+
+## 1.10.0 (2026-12-02)
+
+- **Cubit's character is back**: the Play screen's split-flap level sign, square enamel controls and the Wayfinding look return, without losing the 1.8 bottom navigation or its new sections.
+- **Taps go where you meant**: if a tap lands between arrows, Cubit now finds the nearest visible one; edge-on slivers no longer steal the tap unless you hit them deliberately. The browser player uses the same rule.
+- **Admin on the move**: the admin dashboard now works on phones and tablets, with player cards, full-width filters, 44px controls and level bands that split the 60+ crowd.
+
+## 1.9.1 (2026-11-27)
+
+- **Ranked runs count again**: since 1.8 a lot of honest runs were held for review or never got a rank. Starting a ranked run had to wait behind the app's other requests (friends, league, boards), so the board's clock started late and the run looked tampered with. Ranked runs now have their own connection.
+- **Everyone gets a rank**: the board keeps every player's best runs, so a slower player's run is no longer pushed off by people who play a lot. (The board's side of both fixes is already live.)
+
+## 1.9.0 (2026-11-27)
+
+- **Playtested community cubes**: when you publish a cube from the Cube maker, you play it first. It goes live once you've cleared it yourself, and your time shows on its card as the maker's time to beat. Until then it waits under Community cubes → Mine.
+- **How hard was it?** Once you've cleared a community cube, rate it Easy, Just right or Hard. Every card shows how it feels to the players who cleared it.
+- **Picks**: the best community cubes get a ★ Pick and sit at the top of the list. New cubes may be looked over by a moderator before they go live.
+- Community cubes keep their special arrows even with Plain cubes on, so everyone plays the same cube. Finishing one takes you back to the list.
+- **Add the developer**: I'm Tay and I made Cubit. Add me in Social, or in Settings → About (friend code 18B7-2243), and race my runs. I'd love to see you there!
+- The developer has a pink DEV tag on boards, friend lists, leagues, clubs and community cubes, so you know it's really them.
+
+## 1.8.1 (2026-11-27)
+
+- **The new layout, finished**: 1.8.0 brought the bottom bar, but a lot of the redesign was still missing. This is the rest of it.
+- **Play** is the cube and one big Play button again, with your level and XP in the top corner and today's cubes (daily, weekly, and in December the advent calendar) right below.
+- **Modes**: the mode pills wrap instead of running off the screen, and every way to play has its own tile.
+- **Settings**: groups stay open instead of folding away, with shorter descriptions.
+- **Bio in Settings**: write or edit it under Profile, as well as from your card in Social.
+- **Social**: your friend code shows once, on your card (tap it to copy), your friends come first, and the Road to 1,000 card takes less room.
+- Cards, buttons and tabs are rounder and roomier everywhere.
+
+## 1.8.0 (2026-11-27)
+
+- **Advent calendar**: from 1 December a door opens every day until the 24th, each a cube Cubit picks for that day: it builds 8 and keeps the one with the pink arrow buried deepest, the same for everyone. They grow from 7×7 to a 16×16 finale. Missed doors stay open until 6 January; open all 24 for the Advent calendar badge and the new Holly colourway.
+- **Community cubes**: build a cube in the new **Cube maker** (size, arrow length, special arrows, reroll until it looks right), give it a title and publish it. Everyone can browse the top and newest cubes in Modes, play them, and like them; each card counts who cleared it. Titles are filtered like names and can be reported.
+- **Clubs**: start a club or join one with its 6-letter code (up to 20 players). Everyone's XP this week adds up, and clubs get their own weekly board, under your league in Social → Weekly.
+- **Cubit Wrapped**: from 10 December, your year in numbers on the Play tab, with a picture to share.
+- **Home-screen widget**: your streak and whether today's cube is done; tap it to play.
+- **Daily reminder**: pick the time (8 am to 9 pm), and it now reminds you about today's cube even without a streak. In December it mentions the advent door too.
+- Shared results now carry your friend code, on the picture and in the text, so anyone who sees them can add you.
+- **A new layout**: a bar at the bottom with Play, Modes, Social and Settings, so nothing hides behind a More sheet any more. Play has today's daily and weekly cubes right under the level; Modes lists every way to play, with how you play (Zen to Twist) on top; Social has your profile card, friends and every board; Badges moved into Stats.
+- **Leagues**: each week, play ranked runs to climb a group of up to 20 players in your league. The top three move up (Bronze, Silver, Gold, Platinum, Diamond), the bottom three move down.
+- **Quick messages and challenges**: send a friend "GG!", "Rematch?" and other set lines, or your last win as a challenge they race as a ghost. They only reach friends who added you back.
+- **What your friends did this week**: their runs and level-ups, under your friends in Social.
+- **Bio**: one line about you on your profile and in your friends' lists. No links, handles or numbers, and anyone can report one.
+- **Road to 1,000**: when Cubit reaches 1,000 ranked players, everyone unlocks the Gold colourway. Invite a friend: once they finish a ranked run, you both get 2 hints and a streak freeze.
+- **Friend requests**: adding someone's friend code now tells them. They see "added you as a friend" on the home screen and at the top of Social → Friends, and can add you back in one tap or ignore it. Friends you added before this update get your request too.
+- A friend code nobody has is no longer added; Cubit says so instead.
+- Tap your friend code in Social → Friends to copy it.
+- **Under par**: a bomb can take an arrow in the pink one's way along, so a cube with bombs can be won in fewer taps than par. The win sheet and shared results now say "under par" instead of claiming nobody can do better.
+
+## 1.7.6 (2026-11-20)
+
+- **Try today's again** on the Endless over sheet starts the new run again instead of only showing "Starting your endless run…" (#7).
+
+## 1.7.5 (2026-11-20)
+
+- **Every cube can be finished**: a wormhole could send an arrow's way out into the pink arrow, which Clear all keeps for last, so the last two arrows were stuck for good (#7). Wormholes now always leave a cube clearable with pink last.
+- Switching dark mode or the font size on your phone no longer drops you out of a level onto the home screen.
+- In landscape the cube fits between the top and bottom bars instead of running under the top one.
+
+## 1.7.4 (2026-11-19)
+
+- **No more locked arrows**: an arrow whose way out is clear always leaves. Locked arrows were easy to miss (their dashed core barely showed on light arrows) and bumped for no visible reason (#6). Every cube keeps its arrows, bombs, two-way arrows and wormholes; levels saved before the update, and replays of older runs, play as they were.
+- The new arrows sheet now explains wormholes too.
+- **See what's in the way**: when an arrow bumps, the arrow that stopped it glows red for a moment. Holding an arrow whose way is blocked outlines the blocker too.
+- **Best streak**: your longest daily streak shows in Stats and on your profile.
+- The last ten seconds on the clock count down with a soft clack and a tick you can feel.
+- The clock no longer runs behind the new arrows sheet after you leave the app and come back.
+- Replays of Twist runs now turn the faces as they were turned, and no longer change the cube for the rest of the session.
+- A daily cube saved to My pack (and the pack shared from it) stays that cube instead of gaining bombs and two-way arrows.
+- A highlighted two-way arrow lights up both heads.
+- Fixed: starting a new level within two seconds of a win could show the old level's win sheet over it; a challenge link with no taps in it didn't open.
+
+## 1.7.3 (2026-11-18)
+
+- **New arrows tip stays put**: the explanation of bombs, locked and two-way arrows is now a sheet you close yourself instead of a toast that got cut off, and the clock waits while it's open.
+- Changing a colourway or arrow colour in Settings no longer jumps the page to the top.
+
+## 1.7.2 (2026-11-13)
+
+- **World Cubes on profiles**: public profiles now show how many World Cubes a player helped clear and how many they won by freeing the pink arrow themselves. Winners of World Cubes freed before this update are counted too.
+
+## 1.7.1 (2026-11-13)
+
+- **Plain cubes** (Settings → Look): just the arrows and the cube, with no bombs, locked or two-way arrows, and no wormholes. A level you saved before switching resumes as it was, and the World Cube stays the same for everyone.
+- What's new after an update now covers every version since the one you last opened, not just the newest.
+
+## 1.7.0 (2026-11-13)
+
+![Cubit 1.7.0: bombs, Twist mode, the World Cube and Endless](https://raw.githubusercontent.com/taynotfound/cubit/main/docs/img/whats-new-1.7.0.gif)
+
+- **World Cube** (More): one giant cube every Cubit player clears together, live. Each arrow you clear is gone for everyone, and other players' clears fly off your screen as they happen. Whoever frees the pink arrow wins the cube, puts their name on it and starts the next one.
+- **Twist mode** (Mode): twist a face and every arrowhead on it turns a quarter turn. Twists are unlimited, so a cube can never get stuck, but each one counts against par.
+- **Special arrows** on cubes from 11×11 up: **bombs** (orange core) take every arrow touching them along and set off the bombs they catch in a chain reaction; **locked arrows** (dashed core) wait until their key arrow has gone, and tapping one early points out its key; **two-way arrows** (a head at each end) leave tail first when the head's way is blocked. Daily, weekly and Nightmare cubes stay as they were.
+- **Wormholes**: pairs of portals straight through the cube from each other. A way out that reaches one carries on from the other side.
+- **Endless** (More): cube after cube, each a little bigger, with your lives carrying over. Between cubes, pick a life, 15 seconds or a hint. **Today's endless** is the same run of cubes for everyone, and Rankings has an Endless tab for today's and all-time best runs, each cube checked by the server.
+- **Past daily cubes** (More): a calendar of every daily cube since the first. Play any you missed (it doesn't touch your streak) and race that day's leader as a ghost.
+- **Name cubes** (More): any name makes a cube, the same for everyone who types it. Share it to dare a friend.
+- **Public profile** (Settings, off by default): a page you can share with your level, badges, streak and best runs. There's no account behind it: it hangs off your friend code, and switching it off takes it down.
+- **Combos and arrow preview**: quick clears with no bump count up a combo over the cube, and holding an arrow shows its way out, green when clear and red when blocked. The pink arrow glows once its way out is clear.
+- **Backup code** (Settings → Progress): copy one code to move your progress, settings and place on the board to a new phone.
+- **A new More and Rankings**: More is three tabs of cards (Today, Together, Your way) that fit without scrolling. Rankings has five tabs, a podium for the top three, roomier rows with your own lit up, and anyone with a public profile opens it with a tap.
+- New badges: Demolition, Chain reaction, End of the line and Every day this month.
+- A music volume slider, and the music now loops without a gap.
+- The screen turns with your phone, and menus keep a readable width on tablets.
+- The screen stays on during a level.
+- Rankings shows how many players are on the board.
+- Turning the cube follows your finger the same on every screen size and when zoomed in.
+- Names with slurs are kept off the board.
+- After an update, Cubit shows what's new (this list), once. Settings → About → What's new brings it back. Players from before 1.7 are asked once whether to switch on the online features; "Not now" is final.
+- Fixed: settings that redraw the page (colourway, arrow colour, high contrast) jumped back to the top.
+
+## 1.6.1 (2026-11-05)
+
+- Cubit is by Tay März ([taymaerz.de](https://taymaerz.de)): the credit in Settings now says so and opens the site, and About has a "Made by Tay März" link.
+
+## 1.6.0 (2026-11-05)
+
+- **Friends** (Rankings → Friends): swap 8-character friend codes and see each other's level, XP and best run side by side.
+- **Challenge a friend**: the share text after a win carries a link that opens the same cube with your run as a ghost to race.
+- **My pack**: save cubes you've won from the win sheet, and share the pack as a link. Shared packs land in More → Puzzle packs.
+- **Replay controls**: pause, 2× speed and a scrub bar.
+- **Stats** (tap your name on Play): wins, losses, best and average times per mode, and a five-week calendar of daily solves.
+- **Streak freezes**: finishing a weekly challenge earns one (hold up to two), and each covers one missed daily cube.
+- **Race your best**: replay a cube you've won before and your best run on it comes along as a ghost.
+- Your best daily score shows under More → Daily cube.
+- **High contrast** (Settings → Accessibility): a black-and-white colourway with line colours that stay distinct for colour-blind players.
+- Fixed: replaying a solved daily cube gave a bonus hint every time; Zen and Clean replays ignored take-backs; a saved pack level didn't count towards its pack; the streak reminder stopped after a reboot; "See badges" opened the Daily tab; big cubes could freeze the screen while building; one-letter names couldn't join the rankings; full-clear replays let the pink arrow out early; leaving a level before clearing anything kept an empty saved level.
+- New permission, "run at startup": used only to set the streak reminder again after a reboot.
+
+## 1.5.0 (2026-11-04)
+
+- **Nightmare mode** (Mode on the Play tab): arrows run a full lap round the cube before they leave, so you have to check every face they pass, back faces included. One life, a tight timer, no hints, no powerups, ×3.5 XP. A new badge, Night shift, for your first win.
+- Rankings say "Player LV" for the level from XP, and each tab keeps its own subtitle.
+- After a run, Global rank shows where you stand on the board even when it wasn't your best run.
+
+## 1.4.1.1 (2026-11-03)
+
+- Fixed the cube sometimes zooming when you tapped and then dragged to turn it. Only a two-finger pinch zooms now.
+- Lifting one finger after a pinch no longer jerks the cube round.
+- Flicking the cube spins the same on every phone, and it no longer flings if your finger stopped before lifting.
+- Tapping to stop a spinning cube no longer removes an arrow by accident.
+- Find next resets zoom and pan, so the face it turns to stays on screen.
+
+## 1.4.1 (2026-11-03)
+
+- Support links (Ko-fi and GitHub Sponsors) in Settings, About, and on the website.
+
+## 1.4.0 (2026-11-02)
+
+- **New app ID: `de.taymaerz.cubit`** (it was `com.cubit.game`). Android treats this as a new app, so it installs next to the old one rather than over it. Install 1.4.0, then uninstall the old Cubit. Progress on the old install doesn't carry over, and with rankings on you'll join the board as a new player.
+
+## 1.3.1 (2026-11-02)
+
+- A separate F-Droid build without the GitHub update check. Builds are now reproducible, and releases carry both `Cubit.apk` and `Cubit-fdroid.apk`.
+- Get automatic updates from GitHub with Obtainium (links on the website and in the README).
+
+## 1.3.0 (2026-11-02)
+
+- **Weekly challenge:** one 16×16 cube for everyone, Monday to Sunday, with its own board (Rankings → Week).
+- **Puzzle packs:** Pocket, Needlework, Long lines and Monster, with ten cubes each, picked for how deep the pink arrow sits.
+- **Par:** every cube has a fewest-taps-to-win number. Matching it counts as on par, and there's a badge for it.
+- **Ghost race:** on the daily and weekly cubes, the leader's recorded run plays on your cube by the same clock, and its cleared arrows fade.
+- **Colourways you earn:** six of the twelve open with badges. There are three new badges: On par, Weekender and Collector.
+- **Streak reminder (opt-in):** one notification around 7 pm if your daily streak would end tonight.
+- **Share links** to the daily or weekly cube open that cube in Cubit, or the download page if the friend doesn't have it.
+- **Update notices:** a small card on the Play screen when a new version is out. It can be switched off in About.
+- **Yesterday's cube:** a one-time card with how you placed.
+
+## 1.2.0 (2026-11-02)
+
+- Settings has an About section with the version, an update check against GitHub releases, and links to the website, source and changelog. The version also sits at the bottom of Settings.
+- The website shows the current version, read live from the latest release.
+
+## 1.1.1 (2026-11-02)
+
+- Proper adaptive app icon: the navy ground fills whatever shape your launcher uses, with no more small square on a white circle. Android 13+ themed icons get a line-art version of the cube.
+- The launch screens use the same cube.
+
+## 1.1.0 (2026-11-02)
+
+- Opening screen: a small cube spins in, CUBIT clatters onto the split-flap board, and the tagline fades up. A tap skips it, and it's skipped when animations are turned off.
+- Launch screen: the app opens on its navy ground with the icon, using Android 12's own splash screen where available, so there's no white flash.
+- Loading board: if a big cube takes more than a moment to build, a LOADING board covers the wait.
+
+## 1.0.0 (2026-11-02)
+
+The first release.
+
+- An endless campaign. Cubes start at 10×10 per side with about 100 winding arrows and grow to 18×18, and the pink arrow is buried deeper as levels go on.
+- Clean mode, one tap from the home screen: a see-through glass cube in your colourway, with no HUD. Two-finger tap takes back a move.
+- Modes Zen, Easy, Normal, Hard and Expert, plus an optional Full clear goal (every arrow off, pink last).
+- A daily cube with its own board and a streak, free roam (2×2 to 18×18) and level replays.
+- Powerups Scan, Shield, Freeze, Spare life and Undo, each switchable. Hints are earned for levelling up, perfect runs and daily cubes.
+- Leaving a level saves it, and the save survives the app closing.
+- A first-launch tutorial and setup.
+- Optional global rankings: players, best runs and today's daily cube. Every ranked run is replayed and verified by the server, and runs can be watched back.
+- Badges, XP, a share card, 12 colourways, haptics, sound effects and a synthesized soundtrack.
+- Accessibility: a striped target, a left-handed layout, heavier arrows, and support for the system's Remove animations setting.
+- Signed with the release key. Earlier test builds must be uninstalled once.

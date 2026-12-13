@@ -1,0 +1,858 @@
+{
+  "project": "一箭又一面",
+  "version": "1.0",
+  "date": "2026-12-13",
+  "art_anchor": "art_reference/A01/A01.png",
+  "assets": [
+    {
+      "id": "ENV-001",
+      "category": "ENV",
+      "name": "展馆主室背景",
+      "spec": "9:16独立无字空间背景+景深层",
+      "priority": "P1",
+      "approach": "原创场景/Cocos渲染",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "ENV-002",
+      "category": "ENV",
+      "name": "中式月洞门",
+      "spec": "可重复3D低模与纹理",
+      "priority": "P1",
+      "approach": "原创3D",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "ENV-003",
+      "category": "ENV",
+      "name": "深檀木展示台",
+      "spec": "FBX/GLB+1K PBR+阴影",
+      "priority": "P1",
+      "approach": "原创模型+PolyHaven木纹",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "ENV-004",
+      "category": "ENV",
+      "name": "青白玉底座",
+      "spec": "GLB+底部装饰贴花",
+      "priority": "P1",
+      "approach": "原创3D",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "ENV-005",
+      "category": "ENV",
+      "name": "馆室墙面与地砖",
+      "spec": "1K PBR+静态烘焙",
+      "priority": "P1",
+      "approach": "PolyHaven marble_01",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "ENV-006",
+      "category": "ENV",
+      "name": "展柜灯光环境贴图",
+      "spec": "1K HDR或烘焙Cubemap",
+      "priority": "P1",
+      "approach": "PolyHaven PAV Studio03",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "ENV-007",
+      "category": "ENV",
+      "name": "左侧展示柜",
+      "spec": "3D模型+透明玻璃简化",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "ENV-008",
+      "category": "ENV",
+      "name": "右侧展示柜",
+      "spec": "3D模型+透明玻璃简化",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "ENV-009",
+      "category": "ENV",
+      "name": "馆内字画装饰",
+      "spec": "装饰贴图+独立摆放",
+      "priority": "P2",
+      "approach": "原创/授权素材",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "ENV-010",
+      "category": "ENV",
+      "name": "远景馆藏轮廓",
+      "spec": "低频背景模型L0",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/environment"
+    },
+    {
+      "id": "PUZ-001",
+      "category": "PUZ",
+      "name": "立方体六面结构",
+      "spec": "可实例化3D格子, n=2-12",
+      "priority": "P1",
+      "approach": "程序网格",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-002",
+      "category": "PUZ",
+      "name": "玉石表面块",
+      "spec": "金属度/粗糙度纹理1K",
+      "priority": "P1",
+      "approach": "原创材质",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-003",
+      "category": "PUZ",
+      "name": "瓷白机关块",
+      "spec": "清晰色差/倒角",
+      "priority": "P1",
+      "approach": "原创材质",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-004",
+      "category": "PUZ",
+      "name": "朱漆机关块",
+      "spec": "深红釉光泽",
+      "priority": "P1",
+      "approach": "原创材质",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-005",
+      "category": "PUZ",
+      "name": "跨面直线箭头",
+      "spec": "3D路径曲线或条形网格",
+      "priority": "P1",
+      "approach": "程序化",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-006",
+      "category": "PUZ",
+      "name": "跨面转角箭头",
+      "spec": "沿面折线，不穿角",
+      "priority": "P1",
+      "approach": "程序化",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-007",
+      "category": "PUZ",
+      "name": "箭头头部",
+      "spec": "可按朝向重定向",
+      "priority": "P1",
+      "approach": "程序化",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-008",
+      "category": "PUZ",
+      "name": "占用阻挡高亮",
+      "spec": "Shader+轮廓动效",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-009",
+      "category": "PUZ",
+      "name": "可移除提示扫光",
+      "spec": "Shader+轻量粒子",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-010",
+      "category": "PUZ",
+      "name": "成功滑出路径动画",
+      "spec": "路径插值/流光",
+      "priority": "P1",
+      "approach": "程序化",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-011",
+      "category": "PUZ",
+      "name": "受阻柔和回弹",
+      "spec": "动画曲线",
+      "priority": "P1",
+      "approach": "程序化",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-012",
+      "category": "PUZ",
+      "name": "双向箭头标识",
+      "spec": "局部可反向图案",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-013",
+      "category": "PUZ",
+      "name": "连锁箭头标识",
+      "spec": "一击清除的醒目图案",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-014",
+      "category": "PUZ",
+      "name": "传送门机关",
+      "spec": "3D边框+简化涟漪",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-015",
+      "category": "PUZ",
+      "name": "局部旋转面",
+      "spec": "旋转枢轴和光带",
+      "priority": "P2",
+      "approach": "程序化",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-016",
+      "category": "PUZ",
+      "name": "多层封印外壳",
+      "spec": "可切换多网格",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "PUZ-017",
+      "category": "PUZ",
+      "name": "摄像机轨道/复位",
+      "spec": "自然阻尼/正面吸附",
+      "priority": "P1",
+      "approach": "程序化",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/puzzle"
+    },
+    {
+      "id": "ART-001",
+      "category": "ART",
+      "name": "清代玉鱼首件低模",
+      "spec": "GLB,目标8-20k面,1k纹理",
+      "priority": "P1",
+      "approach": "官方图像参考→原创建模",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-002",
+      "category": "ART",
+      "name": "玉鱼精修/高模源",
+      "spec": "BLEND,形体/纹饰/材质",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-003",
+      "category": "ART",
+      "name": "玉鱼入馆旋转展示动画",
+      "spec": "相机+摆台+动作",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-004",
+      "category": "ART",
+      "name": "玉鱼收藏图鉴图",
+      "spec": "透明主图512+缩略图256",
+      "priority": "P1",
+      "approach": "原创渲染",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-005",
+      "category": "ART",
+      "name": "妇好鸮尊模型",
+      "spec": "低高模+法线/铜绿",
+      "priority": "P2",
+      "approach": "官方资料参考→原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-006",
+      "category": "ART",
+      "name": "红山玉龙模型",
+      "spec": "低高模+玉石材质",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-007",
+      "category": "ART",
+      "name": "良渚玉琮模型",
+      "spec": "低高模+纹饰",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-008",
+      "category": "ART",
+      "name": "翠玉白菜模型",
+      "spec": "玉料分色/昆虫纹样",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-009",
+      "category": "ART",
+      "name": "四羊方尊模型",
+      "spec": "纹饰需审核",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-010",
+      "category": "ART",
+      "name": "斗彩鸡缸杯模型",
+      "spec": "手绘贴花/釉面",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-011",
+      "category": "ART",
+      "name": "三彩骆驼模型",
+      "spec": "三彩釉面贴图",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "ART-012",
+      "category": "ART",
+      "name": "雁鱼铜灯模型",
+      "spec": "灯体/盖可拆",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/artifacts"
+    },
+    {
+      "id": "UI-001",
+      "category": "UI",
+      "name": "中文游戏主Logo",
+      "spec": "独立透明PNG+矢量稿",
+      "priority": "P1",
+      "approach": "原创拆件",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-002",
+      "category": "UI",
+      "name": "顶部玉钱条",
+      "spec": "九宫格PNG/动态数字",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-003",
+      "category": "UI",
+      "name": "收藏进度条",
+      "spec": "背景/填充/图标分离",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-004",
+      "category": "UI",
+      "name": "邮件按钮",
+      "spec": "3态/红点+icon 128",
+      "priority": "P2",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-005",
+      "category": "UI",
+      "name": "设置按钮",
+      "spec": "3态/icon 128",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-006",
+      "category": "UI",
+      "name": "头像/资料入口",
+      "spec": "框架可换头像",
+      "priority": "P2",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-007",
+      "category": "UI",
+      "name": "中央轻提示",
+      "spec": "手势 icon/文本分离",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-008",
+      "category": "UI",
+      "name": "每日挑战入口",
+      "spec": "底板+日历icon+文字",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-009",
+      "category": "UI",
+      "name": "展馆入口",
+      "spec": "底板+馆门icon+文字",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-010",
+      "category": "UI",
+      "name": "主题关卡入口",
+      "spec": "底板+画卷icon+文字",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-011",
+      "category": "UI",
+      "name": "每日领取条",
+      "spec": "礼物icon+底板+奖励",
+      "priority": "P2",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-012",
+      "category": "UI",
+      "name": "领取按钮",
+      "spec": "普通/按下/禁用态",
+      "priority": "P2",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-013",
+      "category": "UI",
+      "name": "底部导航背景",
+      "spec": "九宫格+五官尺寸",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-014",
+      "category": "UI",
+      "name": "底栏四图标",
+      "spec": "首页收藏排行活动全状态",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-015",
+      "category": "UI",
+      "name": "战斗顶部HUD",
+      "spec": "关卡进度/剩余箭头",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-016",
+      "category": "UI",
+      "name": "提示道具按钮",
+      "spec": "按下/禁用/库存",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-017",
+      "category": "UI",
+      "name": "撤回道具按钮",
+      "spec": "按下/禁用/库存",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-018",
+      "category": "UI",
+      "name": "暂停与继续弹窗",
+      "spec": "模块式9-slice",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-019",
+      "category": "UI",
+      "name": "胜利结算页",
+      "spec": "文物入馆/下一关",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-020",
+      "category": "UI",
+      "name": "文物图鉴卡片",
+      "spec": "来源/朝代/编号/解释",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-021",
+      "category": "UI",
+      "name": "展馆布局选择",
+      "spec": "6类主题入口容器",
+      "priority": "P2",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-022",
+      "category": "UI",
+      "name": "排行榜/成就入口",
+      "spec": "真实数据/未开放态",
+      "priority": "P2",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "UI-023",
+      "category": "UI",
+      "name": "通用角标与按钮态",
+      "spec": "统一色版预制体",
+      "priority": "P1",
+      "approach": "原创UI",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/ui"
+    },
+    {
+      "id": "VFX-001",
+      "category": "VFX",
+      "name": "点击确认压感",
+      "spec": "80-150ms",
+      "priority": "P1",
+      "approach": "原创动画",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/vfx"
+    },
+    {
+      "id": "VFX-002",
+      "category": "VFX",
+      "name": "碰撞与遮挡提示",
+      "spec": "低频光斑/轻回弹",
+      "priority": "P1",
+      "approach": "原创动画",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/vfx"
+    },
+    {
+      "id": "VFX-003",
+      "category": "VFX",
+      "name": "箭头移除尾迹",
+      "spec": "轻量粒子/无过曝",
+      "priority": "P1",
+      "approach": "原创Shader",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/vfx"
+    },
+    {
+      "id": "VFX-004",
+      "category": "VFX",
+      "name": "连续消除音画反馈",
+      "spec": "少量数字和火花",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/vfx"
+    },
+    {
+      "id": "VFX-005",
+      "category": "VFX",
+      "name": "玉鱼解封揭晓",
+      "spec": "镜头推进/柔光",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/vfx"
+    },
+    {
+      "id": "VFX-006",
+      "category": "VFX",
+      "name": "藏品入馆陈列",
+      "spec": "展台聚光/转场",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/vfx"
+    },
+    {
+      "id": "VFX-007",
+      "category": "VFX",
+      "name": "每日活动提示",
+      "spec": "不遮挡、无频闪",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/vfx"
+    },
+    {
+      "id": "SFX-001",
+      "category": "SFX",
+      "name": "UI按下",
+      "spec": "OGG/WAV轻木质点击",
+      "priority": "P1",
+      "approach": "Kenney CC0选样+改造",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "SFX-002",
+      "category": "SFX",
+      "name": "箭头成功滑出",
+      "spec": "100-250ms轻划音",
+      "priority": "P1",
+      "approach": "原版/原创混音",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "SFX-003",
+      "category": "SFX",
+      "name": "受阻回弹",
+      "spec": "低音轻碰撞",
+      "priority": "P1",
+      "approach": "Kenney CC0+原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "SFX-004",
+      "category": "SFX",
+      "name": "连击反馈",
+      "spec": "短音阶/音量限制",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "SFX-005",
+      "category": "SFX",
+      "name": "玉石解封声",
+      "spec": "1.0-2.5s钟磬融合",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "SFX-006",
+      "category": "SFX",
+      "name": "物品入馆声",
+      "spec": "短铃+自然尾音",
+      "priority": "P1",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "SFX-007",
+      "category": "SFX",
+      "name": "首页背景音乐",
+      "spec": "缓慢节奏现代国风循环",
+      "priority": "P2",
+      "approach": "原创/OFL许可源",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "SFX-008",
+      "category": "SFX",
+      "name": "解谜背景音乐",
+      "spec": "无主旋律干扰沉浸",
+      "priority": "P2",
+      "approach": "原创",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "SFX-009",
+      "category": "SFX",
+      "name": "设置开关与返回",
+      "spec": "交互成套",
+      "priority": "P1",
+      "approach": "Kenney CC0",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "SFX-010",
+      "category": "SFX",
+      "name": "震动反馈配置",
+      "spec": "微信/抖音不同强度",
+      "priority": "P2",
+      "approach": "平台接口",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets/game-art/audio"
+    },
+    {
+      "id": "PKG-001",
+      "category": "PKG",
+      "name": "A01原图与layout坐标",
+      "spec": "941x1672及归一化表",
+      "priority": "已到位",
+      "approach": "用户选定图",
+      "status": "参考图已保存",
+      "path": "cocos-game/assets"
+    },
+    {
+      "id": "PKG-002",
+      "category": "PKG",
+      "name": "素材来源/许可证台账",
+      "spec": "URL、许可、作者、日期",
+      "priority": "P1",
+      "approach": "人工核验",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets"
+    },
+    {
+      "id": "PKG-003",
+      "category": "PKG",
+      "name": "P1场景Prefab及脚本",
+      "spec": "Cocos 3.8.8可运行",
+      "priority": "P1",
+      "approach": "代码",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets"
+    },
+    {
+      "id": "PKG-004",
+      "category": "PKG",
+      "name": "UI图集与压缩贴图",
+      "spec": "多图集 + WebP/PNG",
+      "priority": "P1",
+      "approach": "打包工具",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets"
+    },
+    {
+      "id": "PKG-005",
+      "category": "PKG",
+      "name": "移动端规格/LOD验收",
+      "spec": "真机截图、GPU统计",
+      "priority": "P1",
+      "approach": "自动+人工",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets"
+    },
+    {
+      "id": "PKG-006",
+      "category": "PKG",
+      "name": "国宝48件资料索引",
+      "spec": "名称、年代、来源、许可证",
+      "priority": "P2",
+      "approach": "逐件核查",
+      "status": "待制作/待核验",
+      "path": "cocos-game/assets"
+    }
+  ]
+}

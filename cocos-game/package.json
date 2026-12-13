@@ -1,0 +1,10 @@
+{
+    "version":  "0.1.0",
+    "name":  "yijian-cocos",
+    "creator":  {
+                    "version":  "3.8.8"
+                },
+    "description":  "一箭又一面 正式Cocos Creator 3.8.8工程",
+    "uuid":  "914737c2-e692-4bd3-a8a2-0b223af38e3b",
+    "private":  true
+}
