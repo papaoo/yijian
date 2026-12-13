@@ -50,3 +50,10 @@ art-source/work/
 *.blend1
 # Local preview process logs
 .local-dev-server*.log
+
+# REST publication temporary files and local screenshots
+.binary-publish-blob-shas.json
+.binary-publish-request.json
+.github-publish-request.json
+cocos-game/p1-cocos-check.png
+cocos-game/.qa-*/
