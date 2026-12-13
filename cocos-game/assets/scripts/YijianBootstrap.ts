@@ -1,7 +1,7 @@
 import {
     _decorator, Component, Node, Camera, DirectionalLight, MeshRenderer, Material,
     Color, Vec3, Quat, primitives, utils, Label, UITransform, Graphics,
-    Layers, input, Input, EventTouch, view, tween
+    Layers, Prefab, instantiate, resources, input, Input, EventTouch, view, tween
 } from 'cc';
 import { P1Levels, type LevelSpec } from './P1Levels';
 
@@ -20,6 +20,7 @@ export class YijianBootstrap extends Component {
     private cam!: Camera;
     private board!: Node;
     private mesh:ReturnType<typeof utils.MeshUtils.createMesh>|null=null;
+    private relic:Node|null=null;
     private materials: Material[]=[];
     private pale!:Material;
     private gold!:Material;
@@ -46,10 +47,10 @@ export class YijianBootstrap extends Component {
         if(uiCam){uiCam.priority=100;uiCam.clearFlags=6;}
         const cameraNode=new Node('PuzzleWorldCamera');
         scene.addChild(cameraNode);
-        cameraNode.setPosition(0,1.0,8.2);
+        cameraNode.setPosition(0,0.7,15.5);
         cameraNode.lookAt(Vec3.ZERO);
         this.cam=cameraNode.addComponent(Camera);
-        this.cam.priority=0;this.cam.fov=42;this.cam.near=0.1;this.cam.far=100;
+        this.cam.priority=0;this.cam.fov=48;this.cam.near=0.1;this.cam.far=100;
         this.cam.clearFlags=7;this.cam.clearColor=new Color(39,68,57,255);
         this.cam.visibility=Layers.Enum.DEFAULT;
 
@@ -70,6 +71,7 @@ export class YijianBootstrap extends Component {
         this.makePlinth(game);
         this.buildUI(ui);
         this.loadLevel(1);
+        this.loadRelic();
         input.on(Input.EventType.TOUCH_START,this.onTouchStart,this);
         input.on(Input.EventType.TOUCH_MOVE,this.onTouchMove,this);
         input.on(Input.EventType.TOUCH_END,this.onTouchEnd,this);
@@ -83,6 +85,17 @@ export class YijianBootstrap extends Component {
         input.off(Input.EventType.TOUCH_CANCEL,this.onTouchCancel,this);
     }
 
+    private loadRelic(){
+        resources.load('artifacts/jade_fish_v001',Prefab,(error,prefab)=>{
+            if(error||!prefab){ console.warn('[Yijian] Jade fish model is not ready',error);return; }
+            const relic=instantiate(prefab);
+            (this.game||this.node).addChild(relic);
+            relic.setPosition(0,-0.35,0);
+            relic.setScale(0.5,0.5,0.5);
+            relic.active=false;
+            this.relic=relic;
+        });
+    }
     private makeMaterial(r:number,g:number,b:number):Material{
         const m=new Material();
         m.initialize({effectName:'builtin-unlit'});
@@ -155,6 +168,7 @@ export class YijianBootstrap extends Component {
             this.rod(group,'arrow-head',head,tip,.135,this.gold);
         });
         this.board.setRotationFromEuler(this.pitch,this.yaw,0);
+        if(this.relic)this.relic.active=false;
         this.title.string='一箭又一面  ·  玉器馆';
         this.say('第 '+level+' 关 · 拖动旋转，点击可移除的曲折箭头');
     }
@@ -172,7 +186,8 @@ export class YijianBootstrap extends Component {
         tween(group).to(.24,{position:shift,scale:V(.95,.95,.95)}).call(()=>group.destroy()).start();
         const left=this.gone.filter(v=>!v).length;
         if(left===0){
-            this.say('国宝解封！  玉鱼 · 原创3D模型制作中');
+            if(this.relic)this.relic.active=true;
+            this.say('国宝解封！  玉鱼 · 原创3D数字复原示意');
             this.hint.string='下一关 →'; 
         }else this.say('已解除 '+(this.gone.length-left)+'/'+this.gone.length+' 道机关');
     }
